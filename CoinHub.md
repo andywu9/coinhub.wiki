@@ -1,3 +1,3 @@
-Welcome to the coinhub wiki!
+Welcome to the Coinhub wiki!
 
 Watch for updates!
