@@ -1,5 +1,5 @@
 # Welcome to the CoinHub wiki!
-For issue tracking please view the project tab on the Github website. We've been tracking issues we need to complete on the project board found here. We find it easier for our team to interact with as opposed to the issues tab.
+For issue tracking please view the project tab on the Github website. We've been tracking issues we need to complete on the project board found here. We find it easier for our team to interact with as opposed to the issues tab. Feel free to fork the repo and start adding contributions!
 
 # The Current Situation
 Currently, there exists a wide amount of exchanges to buy and sell cryptocurrencies from. Each of these exchanges have prices that vary slightly. This can cause investors to miss out on getting the lowest price when buying or the highest price when selling. For this reason, we propose CoinHub.
